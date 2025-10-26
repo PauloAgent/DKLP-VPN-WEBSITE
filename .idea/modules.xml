@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/vpn-admin/vpn-admin.iml" filepath="$PROJECT_DIR$/vpn-admin/vpn-admin.iml" />
+      <module fileurl="file://$PROJECT_DIR$/vpn-sso/vpn-sso.iml" filepath="$PROJECT_DIR$/vpn-sso/vpn-sso.iml" />
+      <module fileurl="file://$PROJECT_DIR$/vpn-statistics/vpn-statistics.iml" filepath="$PROJECT_DIR$/vpn-statistics/vpn-statistics.iml" />
+    </modules>
+  </component>
+</project>
